@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1757156139 source:c:\users\kh\documents\projets c\boucles2\ex6\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
